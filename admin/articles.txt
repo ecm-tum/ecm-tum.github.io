@@ -35,6 +35,13 @@ Angewandte Chemie
 65, 12
 2026
 
+10.1039/d6ta09085k
+Designing lithium precursor chemistry for direct liquid-to-solid Li-garnet battery-electrolyte film synthesis
+L. Quincke, J. Meyer and J. L.M. Rupp
+J. Mater. Chem. A
+available online
+2026
+
 10.1039/D6TA02188C
 The role of precursor decomposition in low-temperature solution-based synthesis and crystallization of Li-garnet solid electrolyte films
 L. Quincke, G. Anand, F. N. Sayeed, C. P. Grey, B. A.J. Lechner and J. L.M. Rupp
